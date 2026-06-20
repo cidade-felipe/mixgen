@@ -216,11 +216,6 @@ def configurar_pagina() -> None:
         page_icon=str(CAMINHO_LOGO),
         layout='wide',
     )
-    st.logo(
-        str(CAMINHO_LOGO),
-        size='large',
-        icon_image=str(CAMINHO_LOGO),
-    )
 
 
 def renderizar_cabecalho() -> None:
