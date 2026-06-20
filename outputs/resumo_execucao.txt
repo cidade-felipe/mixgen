@@ -1,0 +1,28 @@
+Resumo da execucao do algoritmo genetico com DEAP
+
+Orcamento: R$ 100 mil
+Populacao: 140
+Geracoes: 110
+Descendentes por geracao: 140
+Taxa de crossover: 68%
+Taxa de mutacao: 32%
+Semente aleatoria: 42
+
+Receita estimada: R$ 299.46 mil
+Lucro estimado: R$ 199.46 mil
+Risco ponderado: R$ 26.12 mil
+Sinergia estimada: R$ 10.31 mil
+
+Plano recomendado:
+- Otimizacao de conversao: R$ 17 mil (receita R$ 57.5 mil, risco R$ 2.4 mil)
+- Programa de indicacao: R$ 13 mil (receita R$ 38.6 mil, risco R$ 2.6 mil)
+- Conteudo SEO: R$ 12 mil (receita R$ 28.0 mil, risco R$ 2.2 mil)
+- Search Ads: R$ 10 mil (receita R$ 27.9 mil, risco R$ 3.4 mil)
+- CRM e email: R$ 10 mil (receita R$ 32.7 mil, risco R$ 1.6 mil)
+- Retargeting: R$ 8 mil (receita R$ 23.8 mil, risco R$ 2.2 mil)
+- Promocoes marketplace: R$ 8 mil (receita R$ 22.8 mil, risco R$ 2.9 mil)
+- TikTok Ads: R$ 5 mil (receita R$ 13.8 mil, risco R$ 2.6 mil)
+- Webinars B2B: R$ 5 mil (receita R$ 14.1 mil, risco R$ 1.4 mil)
+- LinkedIn Ads: R$ 5 mil (receita R$ 12.2 mil, risco R$ 2.0 mil)
+- YouTube Shorts: R$ 4 mil (receita R$ 9.6 mil, risco R$ 1.6 mil)
+- Influenciadores micro: R$ 3 mil (receita R$ 8.0 mil, risco R$ 1.4 mil)

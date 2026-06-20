@@ -1,0 +1,13 @@
+id,canal,categoria,funil,investimento_mil,receita_estimada_mil,lucro_bruto_mil,risco_ponderado_mil
+CRO,Otimizacao de conversao,produto,conversao,17,57.51999929706616,40.51999929706616,2.3800000000000003
+REFERRAL,Programa de indicacao,relacionamento,retencao,13,38.56846270299297,25.568462702992967,2.6
+SEO,Conteudo SEO,organico,aquisicao,12,27.959089926479535,15.959089926479535,2.16
+SEARCH,Search Ads,midia_paga,conversao,10,27.947772773161425,17.947772773161425,3.4000000000000004
+CRM,CRM e email,relacionamento,retencao,10,32.73951633452495,22.73951633452495,1.6
+RETARGET,Retargeting,midia_paga,conversao,8,23.825981693796415,15.825981693796415,2.24
+MARKETPLACE,Promocoes marketplace,trade,conversao,8,22.832986751082526,14.832986751082526,2.88
+TIKTOK,TikTok Ads,midia_paga,aquisicao,5,13.794941196477977,8.794941196477977,2.6
+WEBINAR,Webinars B2B,b2b,nutricao,5,14.107617537865213,9.107617537865213,1.35
+LINKEDIN,LinkedIn Ads,b2b,aquisicao,5,12.213323511874428,7.213323511874428,2.0
+YOUTUBE,YouTube Shorts,marca,aquisicao,4,9.599756131325805,5.599756131325805,1.56
+INFLU_MICRO,Influenciadores micro,marca,aquisicao,3,8.037081695720444,5.037081695720444,1.35

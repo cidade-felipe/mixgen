@@ -1,0 +1,15 @@
+id,nome,x_km,y_km,prioridade
+E01,Centro de Distribuicao Sul,2.5,1.2,5
+E02,Mercado Vila Nova,4.8,3.1,4
+E03,Farmacia 24h,1.2,4.6,5
+E04,Restaurante Jardim,6.1,1.4,3
+E05,Loja de Autopecas,7.4,5.2,2
+E06,Condominio Aurora,3.3,7.7,4
+E07,Padaria Central,0.9,2.8,5
+E08,Hospital Santa Clara,5.5,8.2,5
+E09,Escola Horizonte,8.7,2.4,3
+E10,Pet Shop Avenida,9.2,6.4,2
+E11,Clinica Popular,2.1,8.9,4
+E12,Atacado Norte,10.5,3.7,1
+E13,Emporio Bela Vista,6.8,9.5,3
+E14,Laboratorio Express,4.1,5.9,5
